@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="c_ffffff_16B">
+        <item name="android:textColor">@color/c_ffffff</item>
+        <item name="android:textSize">16dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="c_ffffff_20B">
+        <item name="android:textColor">@color/c_ffffff</item>
+        <item name="android:textSize">20dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="c_c_333333_12R">
+        <item name="android:textColor">@color/c_333333</item>
+        <item name="android:textSize">12dp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="c_c_333333_14R">
+        <item name="android:textColor">@color/c_333333</item>
+        <item name="android:textSize">14dp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="c_c_333333_20B">
+        <item name="android:textColor">@color/c_333333</item>
+        <item name="android:textSize">20dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="c_000000_20B">
+        <item name="android:textColor">@color/c_000000</item>
+        <item name="android:textSize">20dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

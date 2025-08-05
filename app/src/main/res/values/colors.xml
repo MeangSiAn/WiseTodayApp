@@ -2,4 +2,85 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="main_color">#FFAB40</color>
+
+    <color name="c_ffffff">#FFFFFF</color>
+    <color name="c_000000">#000000</color>
+
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="card_background">#F5F5F5</color>
+    <color name="highlight_bg">#C5CAE9</color>
+
+    <!-- Whites / Grays / Blacks -->
+    <color name="c_eeeeee">#EEEEEE</color>
+    <color name="c_dddddd">#DDDDDD</color>
+    <color name="c_cccccc">#CCCCCC</color>
+    <color name="c_bbbbbb">#BBBBBB</color>
+    <color name="c_aaaaaa">#AAAAAA</color>
+    <color name="c_999999">#999999</color>
+    <color name="c_888888">#888888</color>
+    <color name="c_777777">#777777</color>
+    <color name="c_666666">#666666</color>
+    <color name="c_555555">#555555</color>
+    <color name="c_444444">#444444</color>
+    <color name="c_333333">#333333</color>
+    <color name="c_222222">#222222</color>
+    <color name="c_111111">#111111</color>
+
+    <!-- Blues -->
+    <color name="c_2196f3">#2196F3</color>
+    <color name="c_1976d2">#1976D2</color>
+    <color name="c_0d47a1">#0D47A1</color>
+    <color name="c_64b5f6">#64B5F6</color>
+    <color name="c_bbdefb">#BBDEFB</color>
+
+    <!-- Reds -->
+    <color name="c_f44336">#F44336</color>
+    <color name="c_e53935">#E53935</color>
+    <color name="c_b71c1c">#B71C1C</color>
+    <color name="c_ef9a9a">#EF9A9A</color>
+    <color name="c_ffebee">#FFEBEE</color>
+
+    <!-- Greens -->
+    <color name="c_4caf50">#4CAF50</color>
+    <color name="c_388e3c">#388E3C</color>
+    <color name="c_1b5e20">#1B5E20</color>
+    <color name="c_a5d6a7">#A5D6A7</color>
+    <color name="c_e8f5e9">#E8F5E9</color>
+
+    <!-- Yellows -->
+    <color name="c_ffeb3b">#FFEB3B</color>
+    <color name="c_fbc02d">#FBC02D</color>
+    <color name="c_f57f17">#F57F17</color>
+    <color name="c_fff59d">#FFF59D</color>
+    <color name="c_fffde7">#FFFDE7</color>
+
+    <!-- Purples -->
+    <color name="c_9c27b0">#9C27B0</color>
+    <color name="c_7b1fa2">#7B1FA2</color>
+    <color name="c_4a148c">#4A148C</color>
+    <color name="c_ce93d8">#CE93D8</color>
+    <color name="c_f3e5f5">#F3E5F5</color>
+
+    <!-- Oranges -->
+    <color name="c_ff9800">#FF9800</color>
+    <color name="c_fb8c00">#FB8C00</color>
+    <color name="c_e65100">#E65100</color>
+    <color name="c_ffcc80">#FFCC80</color>
+    <color name="c_fff3e0">#FFF3E0</color>
+
+    <!-- Teals -->
+    <color name="c_009688">#009688</color>
+    <color name="c_00796b">#00796B</color>
+    <color name="c_004d40">#004D40</color>
+    <color name="c_80cbc4">#80CBC4</color>
+    <color name="c_e0f2f1">#E0F2F1</color>
+
+
+    <color name="c_FFAB40">#FFAB40</color>
+    <color name="c_text_on_FFAB40">#212121</color>
 </resources>
